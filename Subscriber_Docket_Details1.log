@@ -1,0 +1,38 @@
+Line 37: Class MSDataGridLib.DataGrid of control DG1 was not a loaded control class.
+Line 328: Class MSDataListLib.DataList of control DataList1 was not a loaded control class.
+Line 713: Class MSComCtl2.DTPicker of control DTPicker2 was not a loaded control class.
+Line 826: Class MSComCtl2.DTPicker of control DTPicker1 was not a loaded control class.
+Line 38: The property name Bindings in DG1 is invalid.
+Line 44: The property name _ExtentX in DG1 is invalid.
+Line 45: The property name _ExtentY in DG1 is invalid.
+Line 46: The property name _Version in DG1 is invalid.
+Line 47: The property name AllowUpdate in DG1 is invalid.
+Line 49: The property name HeadLines in DG1 is invalid.
+Line 50: The property name RowHeight in DG1 is invalid.
+Line 51: The property name FormatLocked in DG1 is invalid.
+Line 60: The property name HeadFont in DG1 is invalid.
+Line 70: The property name ColumnCount in DG1 is invalid.
+Line 83: The property name Column00 in DG1 is invalid.
+Line 96: The property name Column01 in DG1 is invalid.
+Line 109: The property name Column02 in DG1 is invalid.
+Line 122: The property name Column03 in DG1 is invalid.
+Line 135: The property name Column04 in DG1 is invalid.
+Line 148: The property name Column05 in DG1 is invalid.
+Line 161: The property name Column06 in DG1 is invalid.
+Line 162: The property name SplitCount in DG1 is invalid.
+Line 185: The property name Split0 in DG1 is invalid.
+Line 329: The property name Bindings in DataList1 is invalid.
+Line 336: The property name _ExtentX in DataList1 is invalid.
+Line 337: The property name _ExtentY in DataList1 is invalid.
+Line 338: The property name _Version in DataList1 is invalid.
+Line 339: The property name ListField in DataList1 is invalid.
+Line 720: The property name _ExtentX in DTPicker2 is invalid.
+Line 721: The property name _ExtentY in DTPicker2 is invalid.
+Line 722: The property name _Version in DTPicker2 is invalid.
+Line 732: The property name Format in DTPicker2 is invalid.
+Line 733: The property name CurrentDate in DTPicker2 is invalid.
+Line 833: The property name _ExtentX in DTPicker1 is invalid.
+Line 834: The property name _ExtentY in DTPicker1 is invalid.
+Line 835: The property name _Version in DTPicker1 is invalid.
+Line 845: The property name Format in DTPicker1 is invalid.
+Line 846: The property name CurrentDate in DTPicker1 is invalid.

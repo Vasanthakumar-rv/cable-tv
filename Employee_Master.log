@@ -1,0 +1,12 @@
+Line 234: Class MSComCtl2.DTPicker of control DTPicker2 was not a loaded control class.
+Line 256: Class MSComCtl2.DTPicker of control DTPicker1 was not a loaded control class.
+Line 241: The property name _ExtentX in DTPicker2 is invalid.
+Line 242: The property name _ExtentY in DTPicker2 is invalid.
+Line 243: The property name _Version in DTPicker2 is invalid.
+Line 253: The property name Format in DTPicker2 is invalid.
+Line 254: The property name CurrentDate in DTPicker2 is invalid.
+Line 263: The property name _ExtentX in DTPicker1 is invalid.
+Line 264: The property name _ExtentY in DTPicker1 is invalid.
+Line 265: The property name _Version in DTPicker1 is invalid.
+Line 275: The property name Format in DTPicker1 is invalid.
+Line 276: The property name CurrentDate in DTPicker1 is invalid.

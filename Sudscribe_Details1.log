@@ -1,0 +1,32 @@
+Line 37: Class MSDataGridLib.DataGrid of control DG1 was not a loaded control class.
+Line 508: Class MSComCtl2.DTPicker of control DTPicker1 was not a loaded control class.
+Line 730: Class MSDataListLib.DataList of control DataList1 was not a loaded control class.
+Line 38: The property name Bindings in DG1 is invalid.
+Line 44: The property name _ExtentX in DG1 is invalid.
+Line 45: The property name _ExtentY in DG1 is invalid.
+Line 46: The property name _Version in DG1 is invalid.
+Line 47: The property name AllowUpdate in DG1 is invalid.
+Line 48: The property name HeadLines in DG1 is invalid.
+Line 49: The property name RowHeight in DG1 is invalid.
+Line 50: The property name FormatLocked in DG1 is invalid.
+Line 59: The property name HeadFont in DG1 is invalid.
+Line 69: The property name ColumnCount in DG1 is invalid.
+Line 82: The property name Column00 in DG1 is invalid.
+Line 95: The property name Column01 in DG1 is invalid.
+Line 108: The property name Column02 in DG1 is invalid.
+Line 121: The property name Column03 in DG1 is invalid.
+Line 134: The property name Column04 in DG1 is invalid.
+Line 147: The property name Column05 in DG1 is invalid.
+Line 160: The property name Column06 in DG1 is invalid.
+Line 161: The property name SplitCount in DG1 is invalid.
+Line 185: The property name Split0 in DG1 is invalid.
+Line 515: The property name _ExtentX in DTPicker1 is invalid.
+Line 516: The property name _ExtentY in DTPicker1 is invalid.
+Line 517: The property name _Version in DTPicker1 is invalid.
+Line 527: The property name Format in DTPicker1 is invalid.
+Line 528: The property name CurrentDate in DTPicker1 is invalid.
+Line 731: The property name Bindings in DataList1 is invalid.
+Line 738: The property name _ExtentX in DataList1 is invalid.
+Line 739: The property name _ExtentY in DataList1 is invalid.
+Line 740: The property name _Version in DataList1 is invalid.
+Line 741: The property name ListField in DataList1 is invalid.
